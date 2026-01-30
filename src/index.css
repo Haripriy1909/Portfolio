@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+@media(max-width:600px){
+    body{
+        background-color: lightblue;
+    }
+}
+.loader{
+    animation:loader 3s  ease-in-out 5s infinite normal;
+    animation-duration: 5s;
+    animation-delay: 1s;
+    border: 6px solid green;
+    border-top: 6px solid red;
+   
+}
