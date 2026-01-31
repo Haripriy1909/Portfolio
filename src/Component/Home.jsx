@@ -52,7 +52,7 @@ const Home = () => {
                 <img
                   src={portfolio}
                   alt="Developer"
-                  className=" relative w-100 h-100 md:w-72 md:h-200 lg:w-96  mt-20 lg:h-96 object-cover rounded-full border-3 "
+                  className=" relative w-100 border-fuchsia-400 hover:border-blue-500 focus:border-amber-400 h-85 md:w-72 md:h-200 lg:w-96  mt-20 lg:h-96 object-cover rounded-full border-5 "
                 />
               </div>
             </div>
@@ -83,8 +83,8 @@ const Home = () => {
                 <a href="/resume.pdf" download>  Download CV
                 </a></button>
                 <div className="flex scale-90  flex-row items-center justify-center gap-4 mx-7">
-              <a className="hover:scale-95" href="https://www.linkedin.com/in/haripriy-darji" target="_blank"><img src={Linkedin} width="50" alt="logo" /></a>
-              <a className="hover:scale-95"  href="https://github.com/Haripriy1909" target="_blank"><img src={github} alt="logo"width="50" /></a>
+              <a className="hover:scale-95" href="https://www.linkedin.com/in/haripriy-darji" target="_blank"><img src={Linkedin} width="60" alt="logo" /></a>
+              <a className="hover:scale-95"  href="https://github.com/Haripriy1909" target="_blank"><img src={github} alt="logo"width="60" /></a>
               </div>
               </div>
             </div>
