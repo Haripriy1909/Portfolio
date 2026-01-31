@@ -5,6 +5,7 @@ import nodejs from "../assets/nodejs.png";
 import reactjslogo from "../assets/react-js-logo.png";
 import tailwind from "../assets/tailwind.png";
 import typescript from "../assets/typescript.png";
+import javascript from '../assets/javascript.png'
 import github from "../assets/github.png";
 import c from '../assets/c.png';
 import php from '../assets/php.png'
@@ -14,6 +15,7 @@ import mongodb from '../assets/mongo-db.png'
 const skills = [
   { name: "Python", img: python,  progress: 90 },
   {name:"C programming", img:c, progress:85},
+  {name:"JavaScript",img:javascript,progress:97},
   { name: "Node.js", img: nodejs, progress: 85 },
   { name: "React.js", img: reactjslogo,  progress: 95 },
   { name: "Tailwind CSS", img: tailwind,  progress: 90 },
