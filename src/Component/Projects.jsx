@@ -37,7 +37,7 @@ const Projects = () => {
   })
 
   return (
-    <div className='lg:p-4 p-2 mb-[100vh] relative overflow-hidden'>
+    <div className='lg:p-4 p-2  relative overflow-hidden'>
      <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
@@ -61,5 +61,6 @@ const Projects = () => {
     </div>
   )
 }
+
 
 export default Projects
