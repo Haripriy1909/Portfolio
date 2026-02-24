@@ -3,89 +3,102 @@ import arrow from '../assets/upward-arrow.png'
 const Education = () => {
   
   return (
-    <section className="bg-black min-h-screen  text-white py-16 sm:py-20 px-4 sm:px-8 lg:px-20">
+ <section className="bg-neutral-950 min-h-screen text-gray-200 py-16 sm:py-20 px-4 sm:px-8 lg:px-20">
       
-      {/* Heading */}
+      
       <div className="mb-16 max-w-4xl mx-auto text-center">
-        <h2 className="text-3xl sm:text-5xl lg:text-6xl font-mono
-                       bg-gradient-to-r from-cyan-400 to-cyan-300
-                       text-transparent bg-clip-text">
+        <h2 className="text-3xl sm:text-5xl font-semibold tracking-wide">
           My Education
         </h2>
-        <p className="text-gray-400 mt-4 text-xl sm:text-xl font-mono">
+        <p className="text-gray-400 mt-4 text-base sm:text-lg">
           Academic journey highlighting strong fundamentals and continuous learning.
         </p>
       </div>
 
-      {/* Education Container */}
+
       <div className="flex flex-col gap-12 max-w-4xl mx-auto items-center">
 
-        {/* Degree */}
-        <div className="w-full flex flex-col gap-3 border-l-4 border-r-4 border-purple-500
-                        bg-white/5 rounded-2xl p-6 sm:p-8 text-center">
-          <h3 className="text-2xl sm:text-4xl font-semibold text-purple-300">
-            * Bachelor’s Degree
+     
+        <div className="w-full flex flex-col gap-4 border border-gray-800
+                        bg-neutral-900 rounded-xl p-6 sm:p-8 text-center shadow-md">
+          <h3 className="text-xl sm:text-2xl font-semibold text-white">
+            Bachelor’s Degree
           </h3>
 
-          <p className="text-green-300 text-lg sm:text-2xl">
-            → Bachelor of Computer Application (BCA)
+          <p className="text-gray-300 text-lg">
+            Bachelor of Computer Application (BCA)
           </p>
 
-          <p className=" text-sm sm:text-2xl">
-            → Shree Hemchandracharya North Gujarat University (HNGU) <br />
-              <span className='text-amber-300 font-bold'>Timeline</span> → (2024–2027)
+          <p className="text-gray-400 text-sm sm:text-base">
+            Shree Hemchandracharya North Gujarat University (HNGU) <br />
+            <span className='text-gray-300 font-bold'>Timeline: 2024 – 2027</span>
           </p>
 
-          <div className="flex flex-col gap-2 text-gray-300 text-sm sm:text-base mt-3">
-            <span className='text-2xl'>→ Studied core subjects: <span className='text-amber-500 text-xl uppercase font-bold'>DSA, OOPS, DBMS, OS, Web Development</span></span>
-            <span>→ Worked on academic and personal projects</span>
-            <span>→ Developed strong problem-solving and analytical skills</span>
+          <div className="flex flex-col gap-2 text-gray-400 text-sm sm:text-base mt-2">
+            <span>• Studied core subjects: DSA, OOPS, DBMS, OS, Web Development</span>
+            <span>• Worked on academic and personal projects</span>
+            <span>• Developed strong problem-solving and analytical skills</span>
           </div>
         </div>
-<img src={arrow} width="80" className=' hover:animate-bounce bg-transparent backdrop-blur-2xl' alt="arrow" />
-        {/* 12th Standard */}
-        <div className="w-full flex flex-col gap-3 border-l-4 border-r-4 border-pink-500
-                        bg-white/5 rounded-2xl p-6 sm:p-8 text-center">
-          <h3 className="text-2xl sm:text-4xl font-semibold text-pink-300">
-           * Higher Secondary (12th Standard)
+
+        <img 
+          src={arrow} 
+          width="60" 
+          className='opacity-60 mx-auto' 
+          alt="arrow" 
+        />
+
+       
+        <div className="w-full flex flex-col gap-4 border border-gray-800
+                        bg-neutral-900 rounded-xl p-6 sm:p-8 text-center shadow-md">
+          <h3 className="text-xl sm:text-2xl font-semibold text-white">
+            Higher Secondary (12th Standard)
           </h3>
 
-          <p className="text-white text-2xl font-bold sm:text-2xl">
+          <p className="text-gray-300 text-lg">
             Commerce Stream
           </p>
 
-          <p className=" text-sm sm:text-2xl">
-            → N.M Nootan Seva Vidhyalay, Visnagar <br />
-              <span className='text-amber-300 font-bold'>Timeline</span> → (2022–2024)
+          <p className="text-gray-400 text-sm sm:text-base">
+            N.M Nootan Seva Vidhyalay, Visnagar <br />
+            <span className='text-gray-300 font-bold'> Timeline: 2022 – 2024</span>
           </p>
 
-          <div className="flex flex-col gap-2 text-gray-300 text-sm sm:text-lg mt-3">
-            <span>→ Built strong understanding of business & fundamentals</span>
-            <span>→ Developed interest in computers and technology</span>
+          <div className="flex flex-col gap-2 text-gray-400 text-sm sm:text-base mt-2">
+            <span>• Built strong understanding of business fundamentals</span>
+            <span>• Developed interest in computers and technology</span>
           </div>
         </div>
-<img src={arrow} width="80" className='hover:animate-bounce bg-transparent backdrop-blur-2xl' alt="arrow" />
-        {/* 10th Standard */}
-        <div className="w-full flex flex-col gap-3 border-l-4 border-r-4 border-green-400
-                        bg-white/5 rounded-2xl p-6 sm:p-8 text-center">
-          <h3 className="text-2xl sm:text-4xl font-semibold text-blue-300">
-            * Secondary School (10th Standard)
+
+        <img 
+          src={arrow} 
+          width="60" 
+          className='opacity-60 mx-auto' 
+          alt="arrow" 
+        />
+
+        <div className="w-full flex flex-col gap-4 border border-gray-800
+                        bg-neutral-900 rounded-xl p-6 sm:p-8 text-center shadow-md">
+          <h3 className="text-xl sm:text-2xl font-semibold text-white">
+            Secondary School (10th Standard)
           </h3>
 
-          <p className=" text-sm sm:text-2xl">
-            → Shree Sheth M.J Sarvoday High School, Kada <br />
-            <span className='text-amber-300 font-bold'>Timeline</span> →  (2022)
+          <p className="text-gray-400 text-sm sm:text-base">
+            Shree Sheth M.J Sarvoday High School, Kada <br />
+            <span className='text-gray-300 font-bold '> Timeline: 2022</span>
           </p>
 
-          <div className="flex flex-col gap-2 text-gray-300 text-sm sm:text-lg mt-3">
-            <span>→ Completed secondary education with strong academic performance</span>
-            <span>→ Developed curiosity towards technology and logical thinking</span>
+          <div className="flex flex-col gap-2 text-gray-400 text-sm sm:text-base mt-2">
+            <span>• Completed secondary education with strong academic performance</span>
+            <span>• Developed curiosity towards technology and logical thinking</span>
           </div>
         </div>
 
       </div>
     </section>
+
   )
 }
 
 export default Education
+
